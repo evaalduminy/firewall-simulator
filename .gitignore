@@ -1,0 +1,11 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Backup files
+* - نسخة.*
+* - Copy.*
+
+# IDE files
+.vscode/
+.idea/
